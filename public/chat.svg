@@ -1,0 +1,167 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="680" font-family="'Microsoft YaHei','SimHei',sans-serif">
+  <defs>
+    <filter id="cs"><feDropShadow dx="0" dy="2" stdDeviation="6" flood-color="#00000015"/></filter>
+    <filter id="cs2"><feDropShadow dx="0" dy="1" stdDeviation="3" flood-color="#00000010"/></filter>
+  </defs>
+
+  <!-- browser -->
+  <rect width="1000" height="680" rx="8" fill="#e8eaed"/>
+  <rect x="0" y="0" width="1000" height="34" rx="8" fill="#f1f3f4"/>
+  <rect x="0" y="26" width="1000" height="8" fill="#f1f3f4"/>
+  <circle cx="18" cy="17" r="5.5" fill="#ff5f57"/><circle cx="36" cy="17" r="5.5" fill="#febc2e"/><circle cx="54" cy="17" r="5.5" fill="#28c840"/>
+  <rect x="110" y="7" width="580" height="20" rx="10" fill="#fff" stroke="#ddd" stroke-width="1"/>
+  <text x="400" y="21" text-anchor="middle" font-size="11" fill="#aaa">http://xianyi.com/chat</text>
+
+  <!-- bg -->
+  <rect x="0" y="34" width="1000" height="646" fill="#f4f6f9"/>
+
+  <!-- NAV -->
+  <rect x="0" y="34" width="1000" height="50" fill="#1a3a5c"/>
+  <text x="32" y="64" font-size="18" font-weight="bold" fill="#fff">闲置平台</text>
+  <text x="690" y="64" font-size="13" fill="#aac8e8">首页</text>
+  <text x="740" y="64" font-size="13" fill="#aac8e8">商品</text>
+  <text x="790" y="64" font-size="13" fill="#aac8e8">发布</text>
+  <text x="840" y="64" font-size="13" fill="#fff" font-weight="bold">消息
+  </text>
+  <rect x="832" y="40" width="8" height="8" rx="4" fill="#e74c3c"/>
+  <circle cx="920" cy="59" r="15" fill="#4a9fd4"/>
+  <text x="920" y="63" text-anchor="middle" font-size="11" fill="#fff">U</text>
+
+  <!-- === LEFT: conversation list === -->
+  <rect x="0" y="84" width="280" height="596" fill="#fff" filter="url(#cs2)"/>
+  <text x="18" y="112" font-size="16" font-weight="bold" fill="#1a2e45">消息</text>
+  <rect x="14" y="120" width="252" height="30" rx="15" fill="#f0f2f5"/>
+  <text x="32" y="139" font-size="12" fill="#bbb">🔍 搜索聊天</text>
+
+  <!-- Conversation item 1 (active) -->
+  <rect x="0" y="158" width="280" height="72" fill="#eef3fb"/>
+  <rect x="0" y="158" width="4" height="72" fill="#1a3a5c"/>
+  <circle cx="38" cy="194" r="22" fill="#4a9fd4"/>
+  <text x="38" y="199" text-anchor="middle" font-size="14" fill="#fff">M</text>
+  <!-- unread badge -->
+  <circle cx="56" cy="172" r="8" fill="#e74c3c"/>
+  <text x="56" y="176" text-anchor="middle" font-size="9" fill="#fff">3</text>
+  <text x="70" y="186" font-size="13" font-weight="bold" fill="#1a2e45">mac_seller</text>
+  <text x="70" y="204" font-size="11" fill="#888">好的，可以当面验机...</text>
+  <text x="236" y="186" font-size="10" fill="#bbb">14:35</text>
+  <!-- product ref -->
+  <rect x="70" y="212" width="130" height="14" rx="3" fill="#dbe8f5"/>
+  <text x="76" y="222" font-size="9" fill="#5a8ab8">MacBook Pro 2021款</text>
+
+  <!-- Conversation item 2 -->
+  <rect x="0" y="230" width="280" height="72" fill="#fff"/>
+  <circle cx="38" cy="266" r="22" fill="#27ae60"/>
+  <text x="38" y="271" text-anchor="middle" font-size="14" fill="#fff">A</text>
+  <text x="70" y="258" font-size="13" font-weight="bold" fill="#1a2e45">apple_shop</text>
+  <text x="70" y="276" font-size="11" fill="#bbb">我在杭州，支持同城交易</text>
+  <text x="236" y="258" font-size="10" fill="#bbb">昨天</text>
+  <rect x="70" y="284" width="110" height="14" rx="3" fill="#d5ebd8"/>
+  <text x="76" y="294" font-size="9" fill="#2e7d32">iPhone 14 Pro 256G</text>
+
+  <!-- Conversation item 3 -->
+  <rect x="0" y="302" width="280" height="72" fill="#fff"/>
+  <circle cx="38" cy="338" r="22" fill="#9b59b6"/>
+  <text x="38" y="343" text-anchor="middle" font-size="14" fill="#fff">P</text>
+  <text x="70" y="330" font-size="13" font-weight="bold" fill="#1a2e45">ps_gamer</text>
+  <text x="70" y="348" font-size="11" fill="#bbb">好的，交易愉快～</text>
+  <text x="236" y="330" font-size="10" fill="#bbb">03/07</text>
+  <rect x="70" y="356" width="80" height="14" rx="3" fill="#e8d5f0"/>
+  <text x="76" y="366" font-size="9" fill="#6a1b9a">PS5 国行版</text>
+
+  <!-- Conversation item 4 -->
+  <rect x="0" y="374" width="280" height="72" fill="#fff"/>
+  <circle cx="38" cy="410" r="22" fill="#e67e22"/>
+  <text x="38" y="415" text-anchor="middle" font-size="14" fill="#fff">B</text>
+  <text x="70" y="402" font-size="13" font-weight="bold" fill="#1a2e45">bike_rider</text>
+  <text x="70" y="420" font-size="11" fill="#bbb">你好，这个车还在吗？</text>
+  <text x="236" y="402" font-size="10" fill="#bbb">02/26</text>
+  <rect x="70" y="428" width="90" height="14" rx="3" fill="#fff3e0"/>
+  <text x="76" y="438" font-size="9" fill="#bf360c">捷安特山地车 M200</text>
+
+  <!-- === RIGHT: chat window === -->
+  <rect x="280" y="84" width="720" height="596" fill="#f7f9fc"/>
+
+  <!-- Chat header -->
+  <rect x="280" y="84" width="720" height="58" fill="#fff" filter="url(#cs2)"/>
+  <circle cx="316" cy="113" r="18" fill="#4a9fd4"/>
+  <text x="316" y="118" text-anchor="middle" font-size="12" fill="#fff">M</text>
+  <circle cx="330" cy="101" r="5" fill="#2ecc71"/><!-- online dot -->
+  <text x="344" y="107" font-size="14" font-weight="bold" fill="#1a2e45">mac_seller</text>
+  <text x="344" y="123" font-size="11" fill="#27ae60">● 在线</text>
+  <!-- product card in header -->
+  <rect x="620" y="92" width="200" height="40" rx="6" fill="#eef3fb" stroke="#c5d5ea" stroke-width="1"/>
+  <rect x="628" y="98" width="28" height="28" rx="4" fill="#dbe8f5"/>
+  <text x="642" y="117" text-anchor="middle" font-size="14" fill="#7aaad0">💻</text>
+  <text x="664" y="108" font-size="11" font-weight="bold" fill="#1a3a5c">MacBook Pro 2021款</text>
+  <text x="664" y="122" font-size="11" fill="#e74c3c">¥ 6800</text>
+
+  <!-- Messages area bg -->
+  <rect x="280" y="142" width="720" height="428" fill="#f7f9fc"/>
+
+  <!-- Date separator -->
+  <text x="640" y="168" text-anchor="middle" font-size="11" fill="#bbb">2024-03-15  14:20</text>
+
+  <!-- Msg from seller (left) -->
+  <circle cx="306" cy="200" r="16" fill="#4a9fd4"/>
+  <text x="306" y="205" text-anchor="middle" font-size="10" fill="#fff">M</text>
+  <rect x="330" y="182" width="220" height="36" rx="10" rx2="2" fill="#fff" filter="url(#cs2)"/>
+  <rect x="330" y="182" width="12" height="12" rx="2" fill="#fff"/><!-- tail -->
+  <text x="345" y="200" font-size="12" fill="#222">你好，请问还有库存吗？</text>
+  <text x="330" y="225" font-size="10" fill="#ccc">14:20</text>
+
+  <!-- Msg from me (right) -->
+  <circle cx="974" cy="258" r="16" fill="#1a3a5c"/>
+  <text x="974" y="263" text-anchor="middle" font-size="10" fill="#fff">我</text>
+  <rect x="690" y="240" width="272" height="36" rx="10" fill="#1a3a5c" filter="url(#cs2)"/>
+  <text x="706" y="254" font-size="12" fill="#fff">有的，这款是2021年底购入的</text>
+  <text x="706" y="270" font-size="12" fill="#fff">，9成新，性能完好。</text>
+  <rect x="690" y="240" width="272" height="50" rx="10" fill="#1a3a5c" filter="url(#cs2)"/>
+  <text x="706" y="258" font-size="12" fill="#fff">有的，2021年底购入，9成新，</text>
+  <text x="706" y="274" font-size="12" fill="#fff">性能完好，电池健康度92%。</text>
+  <text x="960" y="296" text-anchor="end" font-size="10" fill="#ccc">14:22  ✓✓</text>
+
+  <!-- Msg from seller -->
+  <circle cx="306" cy="326" r="16" fill="#4a9fd4"/>
+  <text x="306" y="331" text-anchor="middle" font-size="10" fill="#fff">M</text>
+  <rect x="330" y="308" width="200" height="36" rx="10" fill="#fff" filter="url(#cs2)"/>
+  <text x="345" y="326" font-size="12" fill="#222">方便当面验机吗？我在</text>
+  <text x="345" y="342" font-size="12" fill="#222">南山区这边。</text>
+  <rect x="330" y="308" width="200" height="50" rx="10" fill="#fff" filter="url(#cs2)"/>
+  <text x="345" y="326" font-size="12" fill="#222">方便当面验机吗？</text>
+  <text x="345" y="342" font-size="12" fill="#222">我在南山区这边。</text>
+  <text x="330" y="366" font-size="10" fill="#ccc">14:28</text>
+
+  <!-- Msg from me -->
+  <circle cx="974" cy="396" r="16" fill="#1a3a5c"/>
+  <text x="974" y="401" text-anchor="middle" font-size="10" fill="#fff">我</text>
+  <rect x="700" y="378" width="262" height="36" rx="10" fill="#1a3a5c" filter="url(#cs2)"/>
+  <text x="716" y="400" font-size="12" fill="#fff">好的，可以约周末当面验机。</text>
+  <text x="960" y="422" text-anchor="end" font-size="10" fill="#ccc">14:35  ✓✓</text>
+
+  <!-- Msg from seller latest -->
+  <circle cx="306" cy="452" r="16" fill="#4a9fd4"/>
+  <text x="306" y="457" text-anchor="middle" font-size="10" fill="#fff">M</text>
+  <rect x="330" y="434" width="240" height="36" rx="10" fill="#fff" filter="url(#cs2)"/>
+  <text x="345" y="452" font-size="12" fill="#222">好的，可以当面验机后再付款，</text>
+  <text x="345" y="468" font-size="12" fill="#222">我周六下午都有空。</text>
+  <rect x="330" y="434" width="240" height="50" rx="10" fill="#fff" filter="url(#cs2)"/>
+  <text x="345" y="452" font-size="12" fill="#222">好的，周六下午都有空，</text>
+  <text x="345" y="468" font-size="12" fill="#222">可以验机后再付款～</text>
+  <text x="330" y="492" font-size="10" fill="#ccc">14:35</text>
+  <!-- unread indicator -->
+  <!-- Input area -->
+  <rect x="280" y="570" width="720" height="110" fill="#fff" stroke="#eee" stroke-width="1"/>
+  <!-- toolbar icons -->
+  <text x="302" y="594" font-size="16" fill="#888">😊</text>
+  <text x="334" y="594" font-size="16" fill="#888">🖼</text>
+  <text x="366" y="594" font-size="16" fill="#888">📁</text>
+  <!-- input box -->
+  <rect x="292" y="602" width="580" height="54" rx="8" fill="#f9fafb" stroke="#dce3ee" stroke-width="1.2"/>
+  <text x="308" y="633" font-size="12" fill="#bbb">输入消息，按 Enter 发送…</text>
+  <!-- send btn -->
+  <rect x="882" y="608" width="96" height="42" rx="8" fill="#1a3a5c"/>
+  <text x="930" y="634" text-anchor="middle" font-size="13" font-weight="bold" fill="#fff">发 送</text>
+
+  <!-- caption -->
+  <text x="500" y="670" text-anchor="middle" font-size="13" fill="#555">图8　聊天页面</text>
+</svg>

@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="720" font-family="'Microsoft YaHei','SimHei',sans-serif">
+  <defs>
+    <filter id="cs"><feDropShadow dx="0" dy="2" stdDeviation="6" flood-color="#00000015"/></filter>
+  </defs>
+
+  <!-- browser -->
+  <rect width="1000" height="720" rx="8" fill="#e8eaed"/>
+  <rect x="0" y="0" width="1000" height="34" rx="8" fill="#f1f3f4"/>
+  <rect x="0" y="26" width="1000" height="8" fill="#f1f3f4"/>
+  <circle cx="18" cy="17" r="5.5" fill="#ff5f57"/><circle cx="36" cy="17" r="5.5" fill="#febc2e"/><circle cx="54" cy="17" r="5.5" fill="#28c840"/>
+  <rect x="110" y="7" width="580" height="20" rx="10" fill="#fff" stroke="#ddd" stroke-width="1"/>
+  <text x="400" y="21" text-anchor="middle" font-size="11" fill="#aaa">http://xianyi.com/publish</text>
+
+  <!-- page bg -->
+  <rect x="0" y="34" width="1000" height="686" fill="#f4f6f9"/>
+
+  <!-- NAV -->
+  <rect x="0" y="34" width="1000" height="50" fill="#1a3a5c"/>
+  <text x="32" y="64" font-size="18" font-weight="bold" fill="#fff">闲置平台</text>
+  <text x="690" y="64" font-size="13" fill="#aac8e8">首页</text>
+  <text x="740" y="64" font-size="13" fill="#aac8e8">商品</text>
+  <text x="790" y="64" font-size="13" fill="#fff" font-weight="bold">发布</text>
+  <text x="840" y="64" font-size="13" fill="#aac8e8">消息</text>
+  <circle cx="920" cy="59" r="15" fill="#4a9fd4"/>
+  <text x="920" y="63" text-anchor="middle" font-size="11" fill="#fff">U</text>
+
+  <!-- Breadcrumb -->
+  <text x="32" y="106" font-size="12" fill="#888">首页 › <tspan fill="#1a3a5c" font-weight="bold">发布商品</tspan></text>
+
+  <!-- Main card -->
+  <rect x="80" y="118" width="840" height="570" rx="12" fill="#fff" filter="url(#cs)"/>
+  <text x="110" y="152" font-size="18" font-weight="bold" fill="#1a2e45">发布商品</text>
+  <line x1="80" y1="162" x2="920" y2="162" stroke="#f0f2f5" stroke-width="1.5"/>
+
+  <!-- LEFT COLUMN: form fields -->
+  <!-- Title -->
+  <text x="110" y="190" font-size="13" font-weight="bold" fill="#333">商品标题 <tspan fill="#e74c3c">*</tspan></text>
+  <rect x="110" y="198" width="480" height="38" rx="6" fill="#f9fafb" stroke="#dce3ee" stroke-width="1.2"/>
+  <text x="124" y="221" font-size="12" fill="#222">二手MacBook Pro 2021款 M1芯片 16GB 512GB</text>
+  <text x="560" y="221" font-size="11" fill="#bbb">42/100</text>
+
+  <!-- Category + Condition row -->
+  <text x="110" y="256" font-size="13" font-weight="bold" fill="#333">商品分类 <tspan fill="#e74c3c">*</tspan></text>
+  <rect x="110" y="264" width="230" height="38" rx="6" fill="#f9fafb" stroke="#dce3ee" stroke-width="1.2"/>
+  <text x="124" y="287" font-size="12" fill="#222">数码电子</text>
+  <text x="328" y="287" font-size="12" fill="#ccc">▾</text>
+  <text x="360" y="256" font-size="13" font-weight="bold" fill="#333">新旧程度 <tspan fill="#e74c3c">*</tspan></text>
+  <rect x="360" y="264" width="230" height="38" rx="6" fill="#f9fafb" stroke="#dce3ee" stroke-width="1.2"/>
+  <text x="374" y="287" font-size="12" fill="#222">9成新</text>
+  <text x="578" y="287" font-size="12" fill="#ccc">▾</text>
+
+  <!-- Price row -->
+  <text x="110" y="322" font-size="13" font-weight="bold" fill="#333">出售价格 <tspan fill="#e74c3c">*</tspan></text>
+  <rect x="110" y="330" width="230" height="38" rx="6" fill="#f9fafb" stroke="#dce3ee" stroke-width="1.2"/>
+  <text x="124" y="353" font-size="12" fill="#222">¥</text>
+  <text x="138" y="353" font-size="12" fill="#222">6800</text>
+  <text x="360" y="322" font-size="13" font-weight="bold" fill="#333">原价（选填）</text>
+  <rect x="360" y="330" width="230" height="38" rx="6" fill="#f9fafb" stroke="#dce3ee" stroke-width="1.2"/>
+  <text x="374" y="353" font-size="12" fill="#222">¥</text>
+  <text x="388" y="353" font-size="12" fill="#bbb">请输入原价</text>
+
+  <!-- Location -->
+  <text x="110" y="388" font-size="13" font-weight="bold" fill="#333">发布地点</text>
+  <rect x="110" y="396" width="480" height="38" rx="6" fill="#f9fafb" stroke="#dce3ee" stroke-width="1.2"/>
+  <text x="124" y="419" font-size="12" fill="#222">📍 广东省深圳市南山区</text>
+
+  <!-- Description -->
+  <text x="110" y="454" font-size="13" font-weight="bold" fill="#333">商品描述</text>
+  <rect x="110" y="462" width="480" height="110" rx="6" fill="#f9fafb" stroke="#dce3ee" stroke-width="1.2"/>
+  <text x="124" y="482" font-size="12" fill="#444">2021款MacBook Pro，M1芯片，16GB内存，512GB固态。</text>
+  <text x="124" y="500" font-size="12" fill="#444">购于2022年初，使用一年半，外观完好无划痕，</text>
+  <text x="124" y="518" font-size="12" fill="#444">电池健康度92%，性能正常。</text>
+  <text x="124" y="536" font-size="12" fill="#444">附原装充电器、原装包装盒，可验机再付款。</text>
+  <text x="560" y="562" font-size="11" fill="#bbb">98/500</text>
+
+  <!-- Submit buttons -->
+  <rect x="110" y="594" width="140" height="42" rx="8" fill="#f0f2f5" stroke="#ddd" stroke-width="1"/>
+  <text x="180" y="620" text-anchor="middle" font-size="13" fill="#666">存为草稿</text>
+  <rect x="264" y="594" width="160" height="42" rx="8" fill="#1a3a5c"/>
+  <text x="344" y="620" text-anchor="middle" font-size="13" font-weight="bold" fill="#fff">立即发布</text>
+  <rect x="438" y="594" width="140" height="42" rx="8" fill="#f5f5f5" stroke="#ddd" stroke-width="1"/>
+  <text x="508" y="620" text-anchor="middle" font-size="13" fill="#aaa">取消</text>
+
+  <!-- RIGHT COLUMN: image upload -->
+  <line x1="620" y1="170" x2="620" y2="670" stroke="#f0f2f5" stroke-width="1.5"/>
+  <text x="648" y="190" font-size="13" font-weight="bold" fill="#333">商品图片 <tspan fill="#e74c3c">*</tspan>  <tspan font-size="11" fill="#999">（最多9张，第1张为封面）</tspan></text>
+
+  <!-- Image grid 3x3 -->
+  <!-- Row1 -->
+  <rect x="648" y="200" width="82" height="82" rx="6" fill="#dbe8f5" stroke="#c5d5ea" stroke-width="1"/>
+  <text x="689" y="250" text-anchor="middle" font-size="22" fill="#7aaad0">💻</text>
+  <rect x="648" y="196" width="22" height="14" rx="3" fill="#1a3a5c"/>
+  <text x="659" y="206" text-anchor="middle" font-size="8" fill="#fff">封面</text>
+
+  <rect x="740" y="200" width="82" height="82" rx="6" fill="#dbe8f5" stroke="#c5d5ea" stroke-width="1"/>
+  <text x="781" y="250" text-anchor="middle" font-size="22" fill="#7aaad0">🖥</text>
+
+  <rect x="832" y="200" width="82" height="82" rx="6" fill="#dbe8f5" stroke="#c5d5ea" stroke-width="1"/>
+  <text x="873" y="250" text-anchor="middle" font-size="22" fill="#7aaad0">⌨</text>
+
+  <!-- Row2 -->
+  <rect x="648" y="294" width="82" height="82" rx="6" fill="#dbe8f5" stroke="#c5d5ea" stroke-width="1"/>
+  <text x="689" y="344" text-anchor="middle" font-size="22" fill="#7aaad0">🔋</text>
+
+  <rect x="740" y="294" width="82" height="82" rx="6" fill="#dbe8f5" stroke="#c5d5ea" stroke-width="1"/>
+  <text x="781" y="344" text-anchor="middle" font-size="22" fill="#7aaad0">📦</text>
+
+  <!-- Upload placeholder -->
+  <rect x="832" y="294" width="82" height="82" rx="6" fill="#f9fafb" stroke="#dce3ee" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <text x="873" y="336" text-anchor="middle" font-size="24" fill="#ccc">+</text>
+  <text x="873" y="352" text-anchor="middle" font-size="10" fill="#bbb">上传图片</text>
+
+  <!-- Row3: all upload placeholders -->
+  <rect x="648" y="388" width="82" height="82" rx="6" fill="#f9fafb" stroke="#dce3ee" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <text x="689" y="430" text-anchor="middle" font-size="24" fill="#ccc">+</text>
+  <text x="648" y="482" width="82" height="82" rx="6" fill="#f9fafb"/>
+  <rect x="740" y="388" width="82" height="82" rx="6" fill="#f9fafb" stroke="#dce3ee" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <text x="781" y="430" text-anchor="middle" font-size="24" fill="#ccc">+</text>
+  <rect x="832" y="388" width="82" height="82" rx="6" fill="#f9fafb" stroke="#dce3ee" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <text x="873" y="430" text-anchor="middle" font-size="24" fill="#ccc">+</text>
+
+  <!-- image count tip -->
+  <text x="648" y="498" font-size="11" fill="#999">已上传 5/9 张，可拖拽调整顺序</text>
+
+  <!-- tips box -->
+  <rect x="648" y="514" width="268" height="90" rx="6" fill="#fffbf0" stroke="#ffe082" stroke-width="1"/>
+  <text x="662" y="534" font-size="12" font-weight="bold" fill="#b8860b">📌 发布须知</text>
+  <text x="662" y="552" font-size="11" fill="#7a5c00">· 请如实描述商品状况，禁止虚假宣传</text>
+  <text x="662" y="568" font-size="11" fill="#7a5c00">· 图片需清晰展示商品实物</text>
+  <text x="662" y="584" font-size="11" fill="#7a5c00">· 违规商品将被下架并处理账号</text>
+  <text x="662" y="600" font-size="11" fill="#7a5c00">· 建议当面交易，注意交易安全</text>
+
+  <!-- caption -->
+  <text x="500" y="710" text-anchor="middle" font-size="13" fill="#555">图6　商品发布页面</text>
+</svg>

@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="680" font-family="'Microsoft YaHei','SimHei',sans-serif">
+  <defs>
+    <filter id="cs"><feDropShadow dx="0" dy="2" stdDeviation="6" flood-color="#00000015"/></filter>
+  </defs>
+
+  <!-- browser -->
+  <rect width="1000" height="680" rx="8" fill="#e8eaed"/>
+  <rect x="0" y="0" width="1000" height="34" rx="8" fill="#f1f3f4"/>
+  <rect x="0" y="26" width="1000" height="8" fill="#f1f3f4"/>
+  <circle cx="18" cy="17" r="5.5" fill="#ff5f57"/><circle cx="36" cy="17" r="5.5" fill="#febc2e"/><circle cx="54" cy="17" r="5.5" fill="#28c840"/>
+  <rect x="110" y="7" width="580" height="20" rx="10" fill="#fff" stroke="#ddd" stroke-width="1"/>
+  <text x="400" y="21" text-anchor="middle" font-size="11" fill="#aaa">http://xianyi.com/orders</text>
+
+  <!-- bg -->
+  <rect x="0" y="34" width="1000" height="646" fill="#f4f6f9"/>
+
+  <!-- NAV -->
+  <rect x="0" y="34" width="1000" height="50" fill="#1a3a5c"/>
+  <text x="32" y="64" font-size="18" font-weight="bold" fill="#fff">闲置平台</text>
+  <text x="690" y="64" font-size="13" fill="#aac8e8">首页</text>
+  <text x="740" y="64" font-size="13" fill="#aac8e8">商品</text>
+  <text x="790" y="64" font-size="13" fill="#aac8e8">发布</text>
+  <text x="840" y="64" font-size="13" fill="#fff" font-weight="bold">我的</text>
+  <circle cx="920" cy="59" r="15" fill="#4a9fd4"/>
+  <text x="920" y="63" text-anchor="middle" font-size="11" fill="#fff">U</text>
+
+  <!-- Sidebar -->
+  <rect x="0" y="84" width="200" height="596" fill="#fff" filter="url(#cs)"/>
+  <!-- User info -->
+  <circle cx="100" cy="128" r="36" fill="#4a9fd4"/>
+  <text x="100" y="133" text-anchor="middle" font-size="22" fill="#fff">U</text>
+  <text x="100" y="178" text-anchor="middle" font-size="14" font-weight="bold" fill="#1a2e45">user_zhang</text>
+  <text x="100" y="196" text-anchor="middle" font-size="11" fill="#999">深圳 · 加入于2023年</text>
+  <!-- Menu -->
+  <text x="24" y="232" font-size="11" fill="#bbb">账号管理</text>
+  <rect x="0" y="240" width="200" height="36" fill="#f0f4fb"/>
+  <rect x="0" y="240" width="4" height="36" fill="#1a3a5c"/>
+  <text x="20" y="263" font-size="13" font-weight="bold" fill="#1a3a5c">📋 我的订单</text>
+  <rect x="0" y="276" width="200" height="36" fill="#fff"/>
+  <text x="20" y="299" font-size="13" fill="#666">📦 我的商品</text>
+  <rect x="0" y="312" width="200" height="36" fill="#fff"/>
+  <text x="20" y="335" font-size="13" fill="#666">❤ 我的收藏</text>
+  <rect x="0" y="348" width="200" height="36" fill="#fff"/>
+  <text x="20" y="371" font-size="13" fill="#666">💬 消息中心</text>
+  <rect x="0" y="384" width="200" height="36" fill="#fff"/>
+  <text x="20" y="407" font-size="13" fill="#666">⭐ 我的评价</text>
+  <rect x="0" y="420" width="200" height="36" fill="#fff"/>
+  <text x="20" y="443" font-size="13" fill="#666">⚙ 账号设置</text>
+
+  <!-- Main content -->
+  <rect x="216" y="84" width="770" height="596" rx="10" fill="#fff" filter="url(#cs)"/>
+  <text x="236" y="116" font-size="17" font-weight="bold" fill="#1a2e45">我的订单</text>
+
+  <!-- Tabs -->
+  <rect x="216" y="124" width="770" height="40" fill="#f8f9fb"/>
+  <!-- tab items -->
+  <rect x="236" y="130" width="80" height="28" rx="5" fill="#1a3a5c"/>
+  <text x="276" y="148" text-anchor="middle" font-size="12" fill="#fff">全部</text>
+  <text x="346" y="148" text-anchor="middle" font-size="12" fill="#888">待确认</text>
+  <rect x="396" y="136" width="16" height="16" rx="8" fill="#e74c3c"/>
+  <text x="404" y="148" text-anchor="middle" font-size="9" fill="#fff">2</text>
+  <text x="456" y="148" text-anchor="middle" font-size="12" fill="#888">已确认</text>
+  <text x="546" y="148" text-anchor="middle" font-size="12" fill="#888">已完成</text>
+  <text x="636" y="148" text-anchor="middle" font-size="12" fill="#888">已取消</text>
+  <!-- toggle -->
+  <rect x="820" y="132" width="80" height="26" rx="5" fill="#f0f2f5" stroke="#ddd" stroke-width="1"/>
+  <text x="860" y="149" text-anchor="middle" font-size="11" fill="#666">我卖出的</text>
+  <rect x="905" y="132" width="68" height="26" rx="5" fill="#1a3a5c"/>
+  <text x="939" y="149" text-anchor="middle" font-size="11" fill="#fff">我买入的</text>
+
+  <!-- Order rows -->
+  <!-- Order 1: PENDING -->
+  <rect x="230" y="178" width="742" height="100" rx="8" fill="#fff" stroke="#f0f2f5" stroke-width="1.5"/>
+  <!-- thumb -->
+  <rect x="246" y="192" width="70" height="70" rx="6" fill="#dbe8f5"/>
+  <text x="281" y="233" text-anchor="middle" font-size="20" fill="#7aaad0">💻</text>
+  <!-- info -->
+  <text x="328" y="210" font-size="13" font-weight="bold" fill="#222">二手MacBook Pro 2021款 M1 16G 512G</text>
+  <text x="328" y="228" font-size="11" fill="#999">订单号：XY2024031500012　·　卖家：mac_seller</text>
+  <text x="328" y="246" font-size="11" fill="#bbb">下单时间：2024-03-15 14:32:08</text>
+  <!-- price -->
+  <text x="780" y="216" text-anchor="end" font-size="15" font-weight="bold" fill="#e74c3c">¥ 6800.00</text>
+  <!-- status badge -->
+  <rect x="800" y="202" width="60" height="22" rx="11" fill="#fff3cd" stroke="#ffc107" stroke-width="1"/>
+  <text x="830" y="217" text-anchor="middle" font-size="11" fill="#856404">待确认</text>
+  <!-- action -->
+  <rect x="852" y="250" width="100" height="26" rx="5" fill="#e74c3c"/>
+  <text x="902" y="267" text-anchor="middle" font-size="11" fill="#fff">取消订单</text>
+  <text x="328" y="266" font-size="11" fill="#bbb">等待卖家确认订单…</text>
+
+  <!-- Order 2: CONFIRMED -->
+  <rect x="230" y="292" width="742" height="100" rx="8" fill="#fff" stroke="#f0f2f5" stroke-width="1.5"/>
+  <rect x="246" y="306" width="70" height="70" rx="6" fill="#d5ebd8"/>
+  <text x="281" y="347" text-anchor="middle" font-size="20" fill="#7ab87e">📱</text>
+  <text x="328" y="324" font-size="13" font-weight="bold" fill="#222">iPhone 14 Pro 256G 暗紫色</text>
+  <text x="328" y="342" font-size="11" fill="#999">订单号：XY2024031200008　·　卖家：apple_shop</text>
+  <text x="328" y="360" font-size="11" fill="#bbb">下单时间：2024-03-12 09:18:44</text>
+  <text x="780" y="330" text-anchor="end" font-size="15" font-weight="bold" fill="#e74c3c">¥ 5200.00</text>
+  <rect x="800" y="316" width="60" height="22" rx="11" fill="#d4edda" stroke="#28a745" stroke-width="1"/>
+  <text x="830" y="331" text-anchor="middle" font-size="11" fill="#155724">已确认</text>
+  <rect x="740" y="364" width="100" height="26" rx="5" fill="#1a3a5c"/>
+  <text x="790" y="381" text-anchor="middle" font-size="11" fill="#fff">确认收货</text>
+  <rect x="852" y="364" width="100" height="26" rx="5" fill="#f0f2f5" stroke="#ddd" stroke-width="1"/>
+  <text x="902" y="381" text-anchor="middle" font-size="11" fill="#666">联系卖家</text>
+
+  <!-- Order 3: FINISHED -->
+  <rect x="230" y="406" width="742" height="100" rx="8" fill="#fff" stroke="#f0f2f5" stroke-width="1.5"/>
+  <rect x="246" y="420" width="70" height="70" rx="6" fill="#e8d5f0"/>
+  <text x="281" y="461" text-anchor="middle" font-size="20" fill="#9b59b6">🎮</text>
+  <text x="328" y="438" font-size="13" font-weight="bold" fill="#222">PS5 国行版 含手柄×2</text>
+  <text x="328" y="456" font-size="11" fill="#999">订单号：XY2024030500003　·　卖家：ps_gamer</text>
+  <text x="328" y="474" font-size="11" fill="#bbb">完成时间：2024-03-07 16:45:20</text>
+  <text x="780" y="444" text-anchor="end" font-size="15" font-weight="bold" fill="#333">¥ 3200.00</text>
+  <rect x="800" y="430" width="60" height="22" rx="11" fill="#e2e3e5" stroke="#aaa" stroke-width="1"/>
+  <text x="830" y="445" text-anchor="middle" font-size="11" fill="#444">已完成</text>
+  <rect x="740" y="478" width="100" height="26" rx="5" fill="#f0f2f5" stroke="#ddd" stroke-width="1"/>
+  <text x="790" y="495" text-anchor="middle" font-size="11" fill="#666">查看详情</text>
+  <rect x="852" y="478" width="100" height="26" rx="5" fill="#fff3cd" stroke="#ffc107" stroke-width="1"/>
+  <text x="902" y="495" text-anchor="middle" font-size="11" fill="#856404">发表评价</text>
+
+  <!-- Order 4: CANCELED -->
+  <rect x="230" y="520" width="742" height="100" rx="8" fill="#fafafa" stroke="#f0f2f5" stroke-width="1.5"/>
+  <rect x="246" y="534" width="70" height="70" rx="6" fill="#eee"/>
+  <text x="281" y="575" text-anchor="middle" font-size="20" fill="#aaa">🚲</text>
+  <text x="328" y="552" font-size="13" font-weight="bold" fill="#aaa">捷安特山地自行车 M200</text>
+  <text x="328" y="570" font-size="11" fill="#bbb">订单号：XY2024028900001　·　卖家：bike_rider</text>
+  <text x="328" y="588" font-size="11" fill="#ccc">取消时间：2024-02-28 11:02:33</text>
+  <text x="780" y="558" text-anchor="end" font-size="15" fill="#bbb">¥ 520.00</text>
+  <rect x="800" y="544" width="60" height="22" rx="11" fill="#f8d7da" stroke="#f5c6cb" stroke-width="1"/>
+  <text x="830" y="559" text-anchor="middle" font-size="11" fill="#721c24">已取消</text>
+  <text x="328" y="607" font-size="11" fill="#ccc">买家主动取消</text>
+  <rect x="852" y="592" width="100" height="26" rx="5" fill="#f0f2f5" stroke="#ddd" stroke-width="1"/>
+  <text x="902" y="609" text-anchor="middle" font-size="11" fill="#999">查看详情</text>
+
+  <!-- caption -->
+  <text x="500" y="670" text-anchor="middle" font-size="13" fill="#555">图7　订单管理页面</text>
+</svg>

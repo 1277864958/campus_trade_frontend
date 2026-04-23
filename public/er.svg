@@ -1,0 +1,339 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1150" height="850" font-family="'Microsoft YaHei','SimHei',sans-serif">
+  <rect width="1150" height="850" fill="#ffffff"/>
+
+  <!-- ══════════════════════════════════════════════
+       TITLE
+  ══════════════════════════════════════════════ -->
+  <text x="550" y="40" text-anchor="middle" font-size="17" font-weight="bold" fill="#000">图2　系统概念模型图（E-R图）</text>
+
+  <!-- ══════════════════════════════════════════════
+       ENTITY BOXES
+       Each entity: outer rect (title bar) + inner attr list
+       Layout grid (center x, top y):
+         用户        cx=200,  cy=340
+         商品        cx=530,  cy=180
+         商品图片    cx=870,  cy=100
+         分类        cx=870,  cy=310
+         订单        cx=530,  cy=510
+         评价        cx=870,  cy=510
+         聊天会话    cx=200,  cy=590
+         消息        cx=530,  cy=690
+  ══════════════════════════════════════════════ -->
+
+  <!-- ─── 用户 cx=200 cy=350 ─── -->
+  <!-- Header bar -->
+  <rect x="110" y="300" width="190" height="26" fill="#000"/>
+  <text x="205" y="318" text-anchor="middle" font-size="13" font-weight="bold" fill="#fff">用户</text>
+  <!-- Attr box -->
+  <rect x="110" y="326" width="190" height="128" fill="#fff" stroke="#000" stroke-width="1.5"/>
+  <line x1="110" y1="346" x2="300" y2="346" stroke="#000" stroke-width="1"/>
+  <text x="125" y="342" font-size="12" fill="#000" font-weight="bold">编号</text>
+  <text x="180" y="342" font-size="12" fill="#000">Integer  〈M〉</text>
+  <line x1="110" y1="362" x2="300" y2="362" stroke="#000" stroke-width="1"/>
+  <text x="125" y="358" font-size="12" fill="#000">用户名</text>
+  <text x="180" y="358" font-size="12" fill="#000">Varchar(50)</text>
+  <line x1="110" y1="378" x2="300" y2="378" stroke="#000" stroke-width="1"/>
+  <text x="125" y="374" font-size="12" fill="#000">密码</text>
+  <text x="180" y="374" font-size="12" fill="#000">Varchar(100)</text>
+  <line x1="110" y1="394" x2="300" y2="394" stroke="#000" stroke-width="1"/>
+  <text x="125" y="390" font-size="12" fill="#000">昵称</text>
+  <text x="180" y="390" font-size="12" fill="#000">Varchar(50)</text>
+  <line x1="110" y1="410" x2="300" y2="410" stroke="#000" stroke-width="1"/>
+  <text x="125" y="406" font-size="12" fill="#000">手机号</text>
+  <text x="180" y="406" font-size="12" fill="#000">Varchar(20)</text>
+  <line x1="110" y1="426" x2="300" y2="426" stroke="#000" stroke-width="1"/>
+  <text x="125" y="422" font-size="12" fill="#000">角色</text>
+  <text x="180" y="422" font-size="12" fill="#000">Varchar(20)</text>
+  <line x1="110" y1="442" x2="300" y2="442" stroke="#000" stroke-width="1"/>
+  <text x="125" y="438" font-size="12" fill="#000">状态</text>
+  <text x="180" y="438" font-size="12" fill="#000">Integer</text>
+  <line x1="110" y1="454" x2="300" y2="454" stroke="#000" stroke-width="0.5" stroke-dasharray="3,2"/>
+  <text x="125" y="451" font-size="11" fill="#555"></text>
+
+  <!-- ─── 商品 cx=530 cy=190 ─── -->
+  <rect x="435" y="130" width="190" height="26" fill="#000"/>
+  <text x="530" y="148" text-anchor="middle" font-size="13" font-weight="bold" fill="#fff">商品</text>
+  <rect x="435" y="156" width="190" height="142" fill="#fff" stroke="#000" stroke-width="1.5"/>
+  <line x1="435" y1="174" x2="625" y2="174" stroke="#000" stroke-width="1"/>
+  <text x="450" y="170" font-size="12" fill="#000" font-weight="bold">编号</text>
+  <text x="510" y="170" font-size="12" fill="#000">Integer  〈M〉</text>
+  <line x1="435" y1="190" x2="625" y2="190" stroke="#000" stroke-width="1"/>
+  <text x="450" y="186" font-size="12" fill="#000">标题</text>
+  <text x="510" y="186" font-size="12" fill="#000">Varchar(100)</text>
+  <line x1="435" y1="206" x2="625" y2="206" stroke="#000" stroke-width="1"/>
+  <text x="450" y="202" font-size="12" fill="#000">描述</text>
+  <text x="510" y="202" font-size="12" fill="#000">Text</text>
+  <line x1="435" y1="222" x2="625" y2="222" stroke="#000" stroke-width="1"/>
+  <text x="450" y="218" font-size="12" fill="#000">价格</text>
+  <text x="510" y="218" font-size="12" fill="#000">Decimal(10,2)</text>
+  <line x1="435" y1="238" x2="625" y2="238" stroke="#000" stroke-width="1"/>
+  <text x="450" y="234" font-size="12" fill="#000">状态</text>
+  <text x="510" y="234" font-size="12" fill="#000">Varchar(20)</text>
+  <line x1="435" y1="254" x2="625" y2="254" stroke="#000" stroke-width="1"/>
+  <text x="450" y="250" font-size="12" fill="#000">浏览次数</text>
+  <text x="510" y="250" font-size="12" fill="#000">Integer</text>
+  <line x1="435" y1="270" x2="625" y2="270" stroke="#000" stroke-width="1"/>
+  <text x="450" y="266" font-size="12" fill="#000">点赞数</text>
+  <text x="510" y="266" font-size="12" fill="#000">Integer</text>
+  <line x1="435" y1="284" x2="625" y2="284" stroke="#000" stroke-width="0.5" stroke-dasharray="3,2"/>
+  <text x="450" y="281" font-size="11" fill="#555"></text>
+
+  <!-- ─── 商品图片 cx=870 cy=100 ─── -->
+  <rect x="775" y="60" width="190" height="26" fill="#000"/>
+  <text x="870" y="78" text-anchor="middle" font-size="13" font-weight="bold" fill="#fff">商品图片</text>
+  <rect x="775" y="86" width="190" height="90" fill="#fff" stroke="#000" stroke-width="1.5"/>
+  <line x1="775" y1="104" x2="965" y2="104" stroke="#000" stroke-width="1"/>
+  <text x="790" y="100" font-size="12" fill="#000" font-weight="bold">编号</text>
+  <text x="850" y="100" font-size="12" fill="#000">Integer  〈M〉</text>
+  <line x1="775" y1="120" x2="965" y2="120" stroke="#000" stroke-width="1"/>
+  <text x="790" y="116" font-size="12" fill="#000">图片地址</text>
+  <text x="850" y="116" font-size="12" fill="#000">Varchar(255)</text>
+  <line x1="775" y1="136" x2="965" y2="136" stroke="#000" stroke-width="1"/>
+  <text x="790" y="132" font-size="12" fill="#000">排序</text>
+  <text x="850" y="132" font-size="12" fill="#000">Integer</text>
+  <line x1="775" y1="158" x2="965" y2="158" stroke="#000" stroke-width="0.5" stroke-dasharray="3,2"/>
+  <text x="790" y="155" font-size="11" fill="#555"></text>
+
+  <!-- ─── 分类 cx=870 cy=310 ─── -->
+  <rect x="775" y="270" width="190" height="26" fill="#000"/>
+  <text x="870" y="288" text-anchor="middle" font-size="13" font-weight="bold" fill="#fff">分类</text>
+  <rect x="775" y="296" width="190" height="104" fill="#fff" stroke="#000" stroke-width="1.5"/>
+  <line x1="775" y1="314" x2="965" y2="314" stroke="#000" stroke-width="1"/>
+  <text x="790" y="310" font-size="12" fill="#000" font-weight="bold">编号</text>
+  <text x="850" y="310" font-size="12" fill="#000">Integer  〈M〉</text>
+  <line x1="775" y1="330" x2="965" y2="330" stroke="#000" stroke-width="1"/>
+  <text x="790" y="326" font-size="12" fill="#000">名称</text>
+  <text x="850" y="326" font-size="12" fill="#000">Varchar(50)</text>
+  <line x1="775" y1="346" x2="965" y2="346" stroke="#000" stroke-width="1"/>
+  <text x="790" y="342" font-size="12" fill="#000">父分类编号</text>
+  <text x="850" y="342" font-size="12" fill="#000">Integer</text>
+  <line x1="775" y1="362" x2="965" y2="362" stroke="#000" stroke-width="1"/>
+  <text x="790" y="358" font-size="12" fill="#000">图标</text>
+  <text x="850" y="358" font-size="12" fill="#000">Varchar(100)</text>
+  <line x1="775" y1="384" x2="965" y2="384" stroke="#000" stroke-width="0.5" stroke-dasharray="3,2"/>
+  <text x="790" y="381" font-size="11" fill="#555"></text>
+
+  <!-- ─── 订单 cx=530 cy=520 ─── -->
+  <rect x="435" y="460" width="190" height="26" fill="#000"/>
+  <text x="530" y="478" text-anchor="middle" font-size="13" font-weight="bold" fill="#fff">订单</text>
+  <rect x="435" y="486" width="190" height="128" fill="#fff" stroke="#000" stroke-width="1.5"/>
+  <line x1="435" y1="504" x2="625" y2="504" stroke="#000" stroke-width="1"/>
+  <text x="450" y="500" font-size="12" fill="#000" font-weight="bold">编号</text>
+  <text x="510" y="500" font-size="12" fill="#000">Integer  〈M〉</text>
+  <line x1="435" y1="520" x2="625" y2="520" stroke="#000" stroke-width="1"/>
+  <text x="450" y="516" font-size="12" fill="#000">订单号</text>
+  <text x="510" y="516" font-size="12" fill="#000">Varchar(32)</text>
+  <line x1="435" y1="536" x2="625" y2="536" stroke="#000" stroke-width="1"/>
+  <text x="450" y="532" font-size="12" fill="#000">买家编号</text>
+  <text x="510" y="532" font-size="12" fill="#000">Integer</text>
+  <line x1="435" y1="552" x2="625" y2="552" stroke="#000" stroke-width="1"/>
+  <text x="450" y="548" font-size="12" fill="#000">卖家编号</text>
+  <text x="510" y="548" font-size="12" fill="#000">Integer</text>
+  <line x1="435" y1="568" x2="625" y2="568" stroke="#000" stroke-width="1"/>
+  <text x="450" y="564" font-size="12" fill="#000">成交价格</text>
+  <text x="510" y="564" font-size="12" fill="#000">Decimal(10,2)</text>
+  <line x1="435" y1="584" x2="625" y2="584" stroke="#000" stroke-width="1"/>
+  <text x="450" y="580" font-size="12" fill="#000">状态</text>
+  <text x="510" y="580" font-size="12" fill="#000">Varchar(20)</text>
+  <line x1="435" y1="602" x2="625" y2="602" stroke="#000" stroke-width="0.5" stroke-dasharray="3,2"/>
+  <text x="450" y="599" font-size="11" fill="#555"></text>
+
+  <!-- ─── 评价 cx=870 cy=520 ─── -->
+  <rect x="775" y="460" width="190" height="26" fill="#000"/>
+  <text x="870" y="478" text-anchor="middle" font-size="13" font-weight="bold" fill="#fff">评价</text>
+  <rect x="775" y="486" width="190" height="114" fill="#fff" stroke="#000" stroke-width="1.5"/>
+  <line x1="775" y1="504" x2="965" y2="504" stroke="#000" stroke-width="1"/>
+  <text x="790" y="500" font-size="12" fill="#000" font-weight="bold">编号</text>
+  <text x="850" y="500" font-size="12" fill="#000">Integer  〈M〉</text>
+  <line x1="775" y1="520" x2="965" y2="520" stroke="#000" stroke-width="1"/>
+  <text x="790" y="516" font-size="12" fill="#000">订单编号</text>
+  <text x="850" y="516" font-size="12" fill="#000">Integer</text>
+  <line x1="775" y1="536" x2="965" y2="536" stroke="#000" stroke-width="1"/>
+  <text x="790" y="532" font-size="12" fill="#000">评价人编号</text>
+  <text x="850" y="532" font-size="12" fill="#000">Integer</text>
+  <line x1="775" y1="552" x2="965" y2="552" stroke="#000" stroke-width="1"/>
+  <text x="790" y="548" font-size="12" fill="#000">评分</text>
+  <text x="850" y="548" font-size="12" fill="#000">Integer</text>
+  <line x1="775" y1="568" x2="965" y2="568" stroke="#000" stroke-width="1"/>
+  <text x="790" y="564" font-size="12" fill="#000">评价内容</text>
+  <text x="850" y="564" font-size="12" fill="#000">Text</text>
+  <line x1="775" y1="586" x2="965" y2="586" stroke="#000" stroke-width="0.5" stroke-dasharray="3,2"/>
+  <text x="790" y="583" font-size="11" fill="#555"></text>
+
+  <!-- ─── 聊天会话 cx=200 cy=670 ─── -->
+  <rect x="110" y="626" width="190" height="26" fill="#000"/>
+  <text x="205" y="644" text-anchor="middle" font-size="13" font-weight="bold" fill="#fff">聊天会话</text>
+  <rect x="110" y="652" width="190" height="90" fill="#fff" stroke="#000" stroke-width="1.5"/>
+  <line x1="110" y1="670" x2="300" y2="670" stroke="#000" stroke-width="1"/>
+  <text x="125" y="666" font-size="12" fill="#000" font-weight="bold">编号</text>
+  <text x="180" y="666" font-size="12" fill="#000">Integer  〈M〉</text>
+  <line x1="110" y1="686" x2="300" y2="686" stroke="#000" stroke-width="1"/>
+  <text x="125" y="682" font-size="12" fill="#000">买家编号</text>
+  <text x="180" y="682" font-size="12" fill="#000">Integer</text>
+  <line x1="110" y1="702" x2="300" y2="702" stroke="#000" stroke-width="1"/>
+  <text x="125" y="698" font-size="12" fill="#000">卖家编号</text>
+  <text x="180" y="698" font-size="12" fill="#000">Integer</text>
+  <line x1="110" y1="724" x2="300" y2="724" stroke="#000" stroke-width="0.5" stroke-dasharray="3,2"/>
+  <text x="125" y="721" font-size="11" fill="#555"></text>
+
+  <!-- ─── 消息 cx=530 cy=730 ─── -->
+  <rect x="435" y="676" width="190" height="26" fill="#000"/>
+  <text x="530" y="694" text-anchor="middle" font-size="13" font-weight="bold" fill="#fff">消息</text>
+  <rect x="435" y="702" width="190" height="104" fill="#fff" stroke="#000" stroke-width="1.5"/>
+  <line x1="435" y1="720" x2="625" y2="720" stroke="#000" stroke-width="1"/>
+  <text x="450" y="716" font-size="12" fill="#000" font-weight="bold">编号</text>
+  <text x="510" y="716" font-size="12" fill="#000">Integer  〈M〉</text>
+  <line x1="435" y1="736" x2="625" y2="736" stroke="#000" stroke-width="1"/>
+  <text x="450" y="732" font-size="12" fill="#000">会话编号</text>
+  <text x="510" y="732" font-size="12" fill="#000">Integer</text>
+  <line x1="435" y1="752" x2="625" y2="752" stroke="#000" stroke-width="1"/>
+  <text x="450" y="748" font-size="12" fill="#000">发送者编号</text>
+  <text x="510" y="748" font-size="12" fill="#000">Integer</text>
+  <line x1="435" y1="768" x2="625" y2="768" stroke="#000" stroke-width="1"/>
+  <text x="450" y="764" font-size="12" fill="#000">消息内容</text>
+  <text x="510" y="764" font-size="12" fill="#000">Text</text>
+  <line x1="435" y1="790" x2="625" y2="790" stroke="#000" stroke-width="0.5" stroke-dasharray="3,2"/>
+  <text x="450" y="787" font-size="11" fill="#555"></text>
+
+  <!-- ══════════════════════════════════════════════
+       RELATIONSHIP DIAMONDS
+       Each diamond: 4 points, label inside
+  ══════════════════════════════════════════════ -->
+
+  <!-- 发布 between 用户(right=290,y=358) and 商品(left=440,y=196)
+       diamond center: cx=370, cy=270 -->
+  <polygon points="370,250 396,270 370,290 344,270" fill="#fff" stroke="#000" stroke-width="1.5"/>
+  <text x="370" y="274" text-anchor="middle" font-size="12" fill="#000">发布</text>
+
+  <!-- 拥有 between 商品(right=620,y=196) and 商品图片(left=780,y=100)
+       diamond center: cx=700, cy=168 -->
+  <polygon points="700,148 726,168 700,188 674,168" fill="#fff" stroke="#000" stroke-width="1.5"/>
+  <text x="700" y="172" text-anchor="middle" font-size="12" fill="#000">拥有</text>
+
+  <!-- 属于 between 商品(right=620,y=230) and 分类(left=780,y=310)
+       diamond center: cx=700, cy=290 -->
+  <polygon points="700,270 726,290 700,310 674,290" fill="#fff" stroke="#000" stroke-width="1.5"/>
+  <text x="700" y="294" text-anchor="middle" font-size="12" fill="#000">属于</text>
+
+  <!-- 下单 between 用户(bottom=200,y=444) and 订单(left=440,y=524)
+       diamond center: cx=370, cy=524 -->
+  <polygon points="370,504 396,524 370,544 344,524" fill="#fff" stroke="#000" stroke-width="1.5"/>
+  <text x="370" y="528" text-anchor="middle" font-size="12" fill="#000">下单</text>
+
+  <!-- 关联 between 商品(bottom=530,y=288) and 订单(top=530,y=460)
+       diamond center: cx=530, cy=388 -->
+  <polygon points="530,368 556,388 530,408 504,388" fill="#fff" stroke="#000" stroke-width="1.5"/>
+  <text x="530" y="392" text-anchor="middle" font-size="12" fill="#000">关联</text>
+
+  <!-- 产生 between 订单(right=620,y=524) and 评价(left=780,y=524)
+       diamond center: cx=700, cy=524 -->
+  <polygon points="700,504 726,524 700,544 674,524" fill="#fff" stroke="#000" stroke-width="1.5"/>
+  <text x="700" y="528" text-anchor="middle" font-size="12" fill="#000">产生</text>
+
+  <!-- 参与 between 用户(bottom=200,y=444) and 聊天会话(top=200,y=626)
+       diamond center: cx=200, cy=560 -->
+  <polygon points="200,540 226,560 200,580 174,560" fill="#fff" stroke="#000" stroke-width="1.5"/>
+  <text x="200" y="564" text-anchor="middle" font-size="12" fill="#000">参与</text>
+
+  <!-- 包含 between 聊天会话(right=290,y=680) and 消息(left=440,y=716)
+       diamond center: cx=370, cy=716 -->
+  <polygon points="370,696 396,716 370,736 344,716" fill="#fff" stroke="#000" stroke-width="1.5"/>
+  <text x="370" y="720" text-anchor="middle" font-size="12" fill="#000">包含</text>
+
+  <!-- ══════════════════════════════════════════════
+       CONNECTION LINES — all orthogonal (no diagonal crossing boxes)
+       Each segment uses L-shaped routing where needed.
+       Cardinality labels near each endpoint.
+  ══════════════════════════════════════════════ -->
+
+  <!-- ── 发布: 用户→diamond→商品 ──
+       用户 right edge (300, 358) → diamond left (344, 270): route via (344, 358) -->
+  <polyline points="300,358 344,358 344,270" fill="none" stroke="#000" stroke-width="1.4"/>
+  <text x="308" y="352" font-size="12" font-weight="bold" fill="#000">1</text>
+  <!-- diamond right (396,270) → 商品 left (435,196): route via (396,196) -->
+  <polyline points="396,270 435,270 435,196" fill="none" stroke="#000" stroke-width="1.4"/>
+  <text x="404" y="264" font-size="12" font-weight="bold" fill="#000">N</text>
+
+  <!-- ── 拥有: 商品→diamond→商品图片 ──
+       商品 right (625,196) → diamond left (674,168): route via (625,168) -->
+  <polyline points="625,196 625,168 674,168" fill="none" stroke="#000" stroke-width="1.4"/>
+  <text x="631" y="188" font-size="12" font-weight="bold" fill="#000">1</text>
+  <!-- diamond right (726,168) → 商品图片 left (775,100): route via (775,168) -->
+  <polyline points="726,168 775,168 775,100" fill="none" stroke="#000" stroke-width="1.4"/>
+  <text x="740" y="162" font-size="12" font-weight="bold" fill="#000">N</text>
+
+  <!-- ── 属于: 商品→diamond→分类 ──
+       商品 right (625,230) → diamond left (674,290): route via (674,230) -->
+  <polyline points="625,230 674,230 674,290" fill="none" stroke="#000" stroke-width="1.4"/>
+  <text x="631" y="224" font-size="12" font-weight="bold" fill="#000">N</text>
+  <!-- diamond right (726,290) → 分类 left (775,310): route via (726,310) -->
+  <polyline points="726,290 726,310 775,310" fill="none" stroke="#000" stroke-width="1.4"/>
+  <text x="740" y="304" font-size="12" font-weight="bold" fill="#000">1</text>
+
+  <!-- ── 下单: 用户→diamond→订单 ──
+       用户 bottom (205,454) → 用户 bottom route down to y=524, left to diamond (344,524) -->
+  <!-- route: 用户右边(300,430) → 右行到344 → 下行到524 → 左到diamond -->
+  <polyline points="300,430 344,430 344,524" fill="none" stroke="#000" stroke-width="1.4"/>
+  <text x="308" y="424" font-size="12" font-weight="bold" fill="#000">1</text>
+  <!-- diamond right (396,524) → 订单 left (435,510): route via (396,510) -->
+  <polyline points="396,524 396,510 435,510" fill="none" stroke="#000" stroke-width="1.4"/>
+  <text x="408" y="518" font-size="12" font-weight="bold" fill="#000">N</text>
+
+  <!-- ── 关联: 商品→diamond→订单 ──
+       商品 bottom (530,294) → diamond top (530,368) -->
+  <line x1="530" y1="294" x2="530" y2="368" stroke="#000" stroke-width="1.4"/>
+  <text x="536" y="330" font-size="12" font-weight="bold" fill="#000">1</text>
+  <!-- diamond bottom (530,408) → 订单 top (530,460) -->
+  <line x1="530" y1="408" x2="530" y2="460" stroke="#000" stroke-width="1.4"/>
+  <text x="536" y="440" font-size="12" font-weight="bold" fill="#000">N</text>
+
+  <!-- ── 产生: 订单→diamond→评价 ──
+       订单 right (625,524) → diamond left (674,524) -->
+  <line x1="625" y1="524" x2="674" y2="524" stroke="#000" stroke-width="1.4"/>
+  <text x="635" y="518" font-size="12" font-weight="bold" fill="#000">1</text>
+  <!-- diamond right (726,524) → 评价 left (775,510): route via (726,510) -->
+  <polyline points="726,524 726,510 775,510" fill="none" stroke="#000" stroke-width="1.4"/>
+  <text x="740" y="504" font-size="12" font-weight="bold" fill="#000">N</text>
+
+  <!-- ── 参与: 用户→diamond→聊天会话 ──
+       用户 bottom-left (110+10=120, 454) → down to y=560, right to diamond(174,560) 
+       route from 用户 left edge (110,390) → left to x=70 → down to y=560 → right to diamond(174,560) -->
+  <polyline points="110,390 70,390 70,560 174,560" fill="none" stroke="#000" stroke-width="1.4"/>
+  <text x="55" y="385" font-size="12" font-weight="bold" fill="#000">M</text>
+  <!-- diamond bottom (200,580) → 聊天会话 top (200,626) -->
+  <line x1="200" y1="580" x2="200" y2="626" stroke="#000" stroke-width="1.4"/>
+  <text x="206" y="610" font-size="12" font-weight="bold" fill="#000">N</text>
+
+  <!-- ── 包含: 聊天会话→diamond→消息 ──
+       聊天会话 right (300,686) → diamond left (344,720): route via (300,720) -->
+  <polyline points="300,686 300,720 344,720" fill="none" stroke="#000" stroke-width="1.4"/>
+  <text x="308" y="714" font-size="12" font-weight="bold" fill="#000">1</text>
+  <!-- diamond right (396,720) → 消息 left (435,720) -->
+  <line x1="396" y1="720" x2="435" y2="720" stroke="#000" stroke-width="1.4"/>
+  <text x="408" y="714" font-size="12" font-weight="bold" fill="#000">N</text>
+
+  <!-- ══════════════════════════════════════════════
+       LEGEND
+  ══════════════════════════════════════════════ -->
+  <rect x="740" y="660" width="330" height="140" rx="4" fill="#fff" stroke="#000" stroke-width="1.2"/>
+  <text x="766" y="682" font-size="12" font-weight="bold" fill="#000">图　例</text>
+  <line x1="740" y1="688" x2="1070" y2="688" stroke="#000" stroke-width="0.8"/>
+
+  <!-- entity -->
+  <rect x="766" y="696" width="60" height="22" fill="#000"/>
+  <text x="796" y="711" text-anchor="middle" font-size="10" fill="#fff">实体名</text>
+  <rect x="766" y="718" width="60" height="22" fill="#fff" stroke="#000" stroke-width="1"/>
+  <text x="796" y="733" text-anchor="middle" font-size="11" fill="#000">属性</text>
+  <text x="834" y="710" font-size="11" fill="#000">实体（黑色标题栏）</text>
+  <text x="834" y="730" font-size="11" fill="#000">属性列表区域</text>
+
+  <!-- diamond -->
+  <polygon points="868,755 884,745 900,755 884,765" fill="#fff" stroke="#000" stroke-width="1.5"/>
+  <text x="884" y="759" text-anchor="middle" font-size="9" fill="#000">联系</text>
+  <text x="910" y="758" font-size="11" fill="#000">联系（菱形）</text>
+
+  <!-- cardinality -->
+  <text x="766" y="780" font-size="12" font-weight="bold" fill="#000">1 / N / M 
+  </text>
+  <text x="850" y="780" font-size="16" fill="#000">基数（一对多 / 多对多）</text>
+</svg>

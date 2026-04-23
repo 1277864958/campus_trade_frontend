@@ -1,0 +1,179 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="680" font-family="'Microsoft YaHei','SimHei',sans-serif">
+  <defs>
+    <filter id="cs"><feDropShadow dx="0" dy="2" stdDeviation="5" flood-color="#00000015"/></filter>
+    <filter id="cs2"><feDropShadow dx="0" dy="1" stdDeviation="3" flood-color="#00000012"/></filter>
+  </defs>
+
+  <!-- browser -->
+  <rect width="1000" height="680" rx="8" fill="#e8eaed"/>
+  <rect x="0" y="0" width="1000" height="34" rx="8" fill="#f1f3f4"/>
+  <rect x="0" y="26" width="1000" height="8" fill="#f1f3f4"/>
+  <circle cx="18" cy="17" r="5.5" fill="#ff5f57"/><circle cx="36" cy="17" r="5.5" fill="#febc2e"/><circle cx="54" cy="17" r="5.5" fill="#28c840"/>
+  <rect x="110" y="7" width="580" height="20" rx="10" fill="#fff" stroke="#ddd" stroke-width="1"/>
+  <text x="400" y="21" text-anchor="middle" font-size="11" fill="#aaa">http://xianyi.com/goods</text>
+
+  <!-- page bg -->
+  <rect x="0" y="34" width="1000" height="646" fill="#f4f6f9"/>
+
+  <!-- NAV -->
+  <rect x="0" y="34" width="1000" height="52" fill="#1a3a5c"/>
+  <text x="32" y="66" font-size="18" font-weight="bold" fill="#fff">闲置平台</text>
+  <!-- search bar -->
+  <rect x="220" y="47" width="360" height="28" rx="14" fill="#fff"/>
+  <text x="238" y="65" font-size="12" fill="#bbb">搜索商品关键词...</text>
+  <rect x="556" y="49" width="22" height="24" rx="12" fill="#2d7fc1"/>
+  <text x="567" y="65" text-anchor="middle" font-size="12" fill="#fff">🔍</text>
+  <!-- nav links -->
+  <text x="640" y="66" font-size="13" fill="#aac8e8">首页</text>
+  <text x="690" y="66" font-size="13" fill="#fff" font-weight="bold">商品</text>
+  <text x="740" y="66" font-size="13" fill="#aac8e8">我的</text>
+  <text x="790" y="66" font-size="13" fill="#aac8e8">消息</text>
+  <!-- avatar -->
+  <circle cx="900" cy="60" r="16" fill="#4a9fd4"/>
+  <text x="900" y="64" text-anchor="middle" font-size="12" fill="#fff">U</text>
+  <rect x="922" y="50" width="56" height="22" rx="11" fill="#2d7fc1"/>
+  <text x="950" y="65" text-anchor="middle" font-size="11" fill="#fff">发布商品</text>
+
+  <!-- Filter bar -->
+  <rect x="0" y="86" width="1000" height="46" fill="#fff" filter="url(#cs2)"/>
+  <!-- category tabs -->
+  <text x="30" y="114" font-size="12" fill="#1a3a5c" font-weight="bold">全部</text>
+  <line x1="30" y1="118" x2="54" y2="118" stroke="#1a3a5c" stroke-width="2"/>
+  <text x="74" y="114" font-size="12" fill="#888">数码电子</text>
+  <text x="140" y="114" font-size="12" fill="#888">书籍教材</text>
+  <text x="208" y="114" font-size="12" fill="#888">服饰鞋包</text>
+  <text x="276" y="114" font-size="12" fill="#888">生活用品</text>
+  <text x="344" y="114" font-size="12" fill="#888">运动户外</text>
+  <text x="412" y="114" font-size="12" fill="#888">美妆护肤</text>
+  <!-- sort -->
+  <text x="660" y="114" font-size="12" fill="#888">排序：</text>
+  <rect x="700" y="100" width="70" height="22" rx="4" fill="#1a3a5c"/>
+  <text x="735" y="115" text-anchor="middle" font-size="11" fill="#fff">最新发布</text>
+  <rect x="778" y="100" width="60" height="22" rx="4" fill="#f0f2f5" stroke="#ddd" stroke-width="1"/>
+  <text x="808" y="115" text-anchor="middle" font-size="11" fill="#666">价格升序</text>
+  <rect x="846" y="100" width="60" height="22" rx="4" fill="#f0f2f5" stroke="#ddd" stroke-width="1"/>
+  <text x="876" y="115" text-anchor="middle" font-size="11" fill="#666">最热门</text>
+  <!-- price filter -->
+  <text x="920" y="114" font-size="11" fill="#888">价格区间</text>
+
+  <!-- Goods grid: 4 cols x 2 rows -->
+  <!-- Row 1 -->
+  <!-- Card 1 -->
+  <rect x="24" y="146" width="220" height="240" rx="10" fill="#fff" filter="url(#cs)"/>
+  <rect x="24" y="146" width="220" height="140" rx="10" fill="#dbe8f5"/>
+  <rect x="24" y="266" width="220" height="20" fill="#dbe8f5"/>
+  <text x="134" y="220" text-anchor="middle" font-size="28" fill="#8aaac8">📷</text>
+  <text x="34" y="302" font-size="12" font-weight="bold" fill="#222">二手MacBook Pro 2021款</text>
+  <text x="34" y="318" font-size="11" fill="#999">9成新 · 深圳</text>
+  <text x="34" y="345" font-size="16" font-weight="bold" fill="#e74c3c">¥ 6800</text>
+  <text x="180" y="345" font-size="11" fill="#ccc" text-decoration="line-through">¥12000</text>
+  <text x="34" y="362" font-size="10" fill="#bbb">👁 342  ❤ 56</text>
+  <rect x="168" y="352" width="60" height="22" rx="11" fill="#1a3a5c"/>
+  <text x="198" y="367" text-anchor="middle" font-size="11" fill="#fff">联系卖家</text>
+
+  <!-- Card 2 -->
+  <rect x="260" y="146" width="220" height="240" rx="10" fill="#fff" filter="url(#cs)"/>
+  <rect x="260" y="146" width="220" height="140" rx="10" fill="#d5ebd8"/>
+  <rect x="260" y="266" width="220" height="20" fill="#d5ebd8"/>
+  <text x="370" y="220" text-anchor="middle" font-size="28" fill="#7ab87e">📚</text>
+  <text x="270" y="302" font-size="12" font-weight="bold" fill="#222">计算机网络 第8版 谢希仁</text>
+  <text x="270" y="318" font-size="11" fill="#999">全新 · 北京</text>
+  <text x="270" y="345" font-size="16" font-weight="bold" fill="#e74c3c">¥ 25</text>
+  <text x="310" y="345" font-size="11" fill="#ccc" text-decoration="line-through">¥59</text>
+  <text x="270" y="362" font-size="10" fill="#bbb">👁 128  ❤ 14</text>
+  <rect x="404" y="352" width="60" height="22" rx="11" fill="#1a3a5c"/>
+  <text x="434" y="367" text-anchor="middle" font-size="11" fill="#fff">联系卖家</text>
+
+  <!-- Card 3 -->
+  <rect x="496" y="146" width="220" height="240" rx="10" fill="#fff" filter="url(#cs)"/>
+  <rect x="496" y="146" width="220" height="140" rx="10" fill="#f5e6d3"/>
+  <rect x="496" y="266" width="220" height="20" fill="#f5e6d3"/>
+  <text x="606" y="220" text-anchor="middle" font-size="28" fill="#c8956a">👟</text>
+  <text x="506" y="302" font-size="12" font-weight="bold" fill="#222">Nike Air Max 270 42码</text>
+  <text x="506" y="318" font-size="11" fill="#999">8成新 · 上海</text>
+  <text x="506" y="345" font-size="16" font-weight="bold" fill="#e74c3c">¥ 380</text>
+  <text x="556" y="345" font-size="11" fill="#ccc" text-decoration="line-through">¥899</text>
+  <text x="506" y="362" font-size="10" fill="#bbb">👁 209  ❤ 33</text>
+  <rect x="640" y="352" width="60" height="22" rx="11" fill="#1a3a5c"/>
+  <text x="670" y="367" text-anchor="middle" font-size="11" fill="#fff">联系卖家</text>
+
+  <!-- Card 4 -->
+  <rect x="732" y="146" width="220" height="240" rx="10" fill="#fff" filter="url(#cs)"/>
+  <rect x="732" y="146" width="220" height="140" rx="10" fill="#e8d5f0"/>
+  <rect x="732" y="266" width="220" height="20" fill="#e8d5f0"/>
+  <text x="842" y="220" text-anchor="middle" font-size="28" fill="#9b59b6">🎮</text>
+  <text x="742" y="302" font-size="12" font-weight="bold" fill="#222">PS5 国行版 含手柄×2</text>
+  <text x="742" y="318" font-size="11" fill="#999">95新 · 广州</text>
+  <text x="742" y="345" font-size="16" font-weight="bold" fill="#e74c3c">¥ 3200</text>
+  <text x="800" y="345" font-size="11" fill="#ccc" text-decoration="line-through">¥3999</text>
+  <text x="742" y="362" font-size="10" fill="#bbb">👁 418  ❤ 72</text>
+  <rect x="876" y="352" width="60" height="22" rx="11" fill="#1a3a5c"/>
+  <text x="906" y="367" text-anchor="middle" font-size="11" fill="#fff">联系卖家</text>
+
+  <!-- Row 2 -->
+  <!-- Card 5 -->
+  <rect x="24" y="402" width="220" height="240" rx="10" fill="#fff" filter="url(#cs)"/>
+  <rect x="24" y="402" width="220" height="140" rx="10" fill="#fde8e8"/>
+  <rect x="24" y="522" width="220" height="20" fill="#fde8e8"/>
+  <text x="134" y="476" text-anchor="middle" font-size="28" fill="#e07070">🚲</text>
+  <text x="34" y="558" font-size="12" font-weight="bold" fill="#222">捷安特山地自行车 M200</text>
+  <text x="34" y="574" font-size="11" fill="#999">7成新 · 成都</text>
+  <text x="34" y="601" font-size="16" font-weight="bold" fill="#e74c3c">¥ 520</text>
+  <text x="82" y="601" font-size="11" fill="#ccc" text-decoration="line-through">¥1200</text>
+  <text x="34" y="618" font-size="10" fill="#bbb">👁 176  ❤ 28</text>
+  <rect x="168" y="608" width="60" height="22" rx="11" fill="#1a3a5c"/>
+  <text x="198" y="623" text-anchor="middle" font-size="11" fill="#fff">联系卖家</text>
+
+  <!-- Card 6 -->
+  <rect x="260" y="402" width="220" height="240" rx="10" fill="#fff" filter="url(#cs)"/>
+  <rect x="260" y="402" width="220" height="140" rx="10" fill="#d8eef8"/>
+  <rect x="260" y="522" width="220" height="20" fill="#d8eef8"/>
+  <text x="370" y="476" text-anchor="middle" font-size="28" fill="#5ba8d0">📱</text>
+  <text x="270" y="558" font-size="12" font-weight="bold" fill="#222">iPhone 14 Pro 256G 暗紫色</text>
+  <text x="270" y="574" font-size="11" fill="#999">9成新 · 杭州</text>
+  <text x="270" y="601" font-size="16" font-weight="bold" fill="#e74c3c">¥ 5200</text>
+  <text x="332" y="601" font-size="11" fill="#ccc" text-decoration="line-through">¥7999</text>
+  <text x="270" y="618" font-size="10" fill="#bbb">👁 523  ❤ 89</text>
+  <rect x="404" y="608" width="60" height="22" rx="11" fill="#1a3a5c"/>
+  <text x="434" y="623" text-anchor="middle" font-size="11" fill="#fff">联系卖家</text>
+
+  <!-- Card 7 -->
+  <rect x="496" y="402" width="220" height="240" rx="10" fill="#fff" filter="url(#cs)"/>
+  <rect x="496" y="402" width="220" height="140" rx="10" fill="#e8f0e0"/>
+  <rect x="496" y="522" width="220" height="20" fill="#e8f0e0"/>
+  <text x="606" y="476" text-anchor="middle" font-size="28" fill="#7aa860">🎒</text>
+  <text x="506" y="558" font-size="12" font-weight="bold" fill="#222">迪卡侬徒步双肩包 40L</text>
+  <text x="506" y="574" font-size="11" fill="#999">全新 · 武汉</text>
+  <text x="506" y="601" font-size="16" font-weight="bold" fill="#e74c3c">¥ 180</text>
+  <text x="548" y="601" font-size="11" fill="#ccc" text-decoration="line-through">¥299</text>
+  <text x="506" y="618" font-size="10" fill="#bbb">👁 94   ❤ 11</text>
+  <rect x="640" y="608" width="60" height="22" rx="11" fill="#1a3a5c"/>
+  <text x="670" y="623" text-anchor="middle" font-size="11" fill="#fff">联系卖家</text>
+
+  <!-- Card 8 -->
+  <rect x="732" y="402" width="220" height="240" rx="10" fill="#fff" filter="url(#cs)"/>
+  <rect x="732" y="402" width="220" height="140" rx="10" fill="#fff3dc"/>
+  <rect x="732" y="522" width="220" height="20" fill="#fff3dc"/>
+  <text x="842" y="476" text-anchor="middle" font-size="28" fill="#c8a040">🖥</text>
+  <text x="742" y="558" font-size="12" font-weight="bold" fill="#222">戴尔27寸4K显示器 U2723D</text>
+  <text x="742" y="574" font-size="11" fill="#999">9成新 · 北京</text>
+  <text x="742" y="601" font-size="16" font-weight="bold" fill="#e74c3c">¥ 2600</text>
+  <text x="800" y="601" font-size="11" fill="#ccc" text-decoration="line-through">¥3999</text>
+  <text x="742" y="618" font-size="10" fill="#bbb">👁 287  ❤ 45</text>
+  <rect x="876" y="608" width="60" height="22" rx="11" fill="#1a3a5c"/>
+  <text x="906" y="623" text-anchor="middle" font-size="11" fill="#fff">联系卖家</text>
+
+  <!-- Pagination -->
+  <rect x="420" y="654" width="32" height="22" rx="4" fill="#1a3a5c"/>
+  <text x="436" y="669" text-anchor="middle" font-size="12" fill="#fff">1</text>
+  <rect x="458" y="654" width="32" height="22" rx="4" fill="#f0f2f5" stroke="#ddd" stroke-width="1"/>
+  <text x="474" y="669" text-anchor="middle" font-size="12" fill="#666">2</text>
+  <rect x="496" y="654" width="32" height="22" rx="4" fill="#f0f2f5" stroke="#ddd" stroke-width="1"/>
+  <text x="512" y="669" text-anchor="middle" font-size="12" fill="#666">3</text>
+  <text x="534" y="669" font-size="12" fill="#aaa">...</text>
+  <rect x="550" y="654" width="32" height="22" rx="4" fill="#f0f2f5" stroke="#ddd" stroke-width="1"/>
+  <text x="566" y="669" text-anchor="middle" font-size="12" fill="#666">下一页 ›</text>
+
+  <!-- caption -->
+  <text x="500" y="696" text-anchor="middle" font-size="13" fill="#555">图5　商品列表页面</text>
+</svg>

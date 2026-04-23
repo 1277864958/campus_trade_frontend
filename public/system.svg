@@ -1,0 +1,195 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="580" font-family="'Microsoft YaHei', 'SimHei', sans-serif">
+  <rect width="980" height="580" fill="#ffffff"/>
+
+  <!-- Title -->
+  <text x="490" y="36" text-anchor="middle" font-size="18" font-weight="bold" fill="#000000">图1　系统功能结构图</text>
+
+  <!-- ═══ ROOT ═══ -->
+  <rect x="340" y="56" width="260" height="42" rx="5" fill="#ffffff" stroke="#000000" stroke-width="2"/>
+  <text x="470" y="82" text-anchor="middle" font-size="14" font-weight="bold" fill="#000000">闲置物品交易平台</text>
+
+  <!-- Root drop line -->
+  <line x1="470" y1="98" x2="470" y2="124" stroke="#000" stroke-width="1.5"/>
+
+  <!-- Horizontal spine: spans all 7 module centers
+       Module x-centers (evenly spaced in 980px with padding):
+       mod1=70, mod2=210, mod3=340, mod4=470, mod5=600, mod6=730, mod7=870
+       Module box width=120, so x = center-60 -->
+  <line x1="70" y1="124" x2="870" y2="124" stroke="#000" stroke-width="1.5"/>
+
+  <!-- Drop lines to each module -->
+  <line x1="70"  y1="124" x2="70"  y2="148" stroke="#000" stroke-width="1.5"/>
+  <line x1="210" y1="124" x2="210" y2="148" stroke="#000" stroke-width="1.5"/>
+  <line x1="340" y1="124" x2="340" y2="148" stroke="#000" stroke-width="1.5"/>
+  <line x1="470" y1="124" x2="470" y2="148" stroke="#000" stroke-width="1.5"/>
+  <line x1="600" y1="124" x2="600" y2="148" stroke="#000" stroke-width="1.5"/>
+  <line x1="730" y1="124" x2="730" y2="148" stroke="#000" stroke-width="1.5"/>
+  <line x1="870" y1="124" x2="870" y2="148" stroke="#000" stroke-width="1.5"/>
+
+  <!-- ═══ MODULE BOXES ═══ -->
+  <!-- 1. 用户认证 -->
+  <rect x="10"  y="148" width="120" height="36" rx="4" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+  <text x="70"  y="171" text-anchor="middle" font-size="12" font-weight="bold" fill="#000000">用户认证模块</text>
+  <!-- 2. 商品管理 -->
+  <rect x="150" y="148" width="120" height="36" rx="4" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+  <text x="210" y="171" text-anchor="middle" font-size="12" font-weight="bold" fill="#000000">商品管理模块</text>
+  <!-- 3. 搜索分类 -->
+  <rect x="280" y="148" width="120" height="36" rx="4" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+  <text x="340" y="171" text-anchor="middle" font-size="12" font-weight="bold" fill="#000000">搜索与分类模块</text>
+  <!-- 4. 订单管理 -->
+  <rect x="410" y="148" width="120" height="36" rx="4" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+  <text x="470" y="171" text-anchor="middle" font-size="12" font-weight="bold" fill="#000000">订单管理模块</text>
+  <!-- 5. 评价 -->
+  <rect x="540" y="148" width="120" height="36" rx="4" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+  <text x="600" y="171" text-anchor="middle" font-size="12" font-weight="bold" fill="#000000">评价模块</text>
+  <!-- 6. 即时通信 -->
+  <rect x="670" y="148" width="120" height="36" rx="4" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+  <text x="730" y="171" text-anchor="middle" font-size="12" font-weight="bold" fill="#000000">即时通信模块</text>
+  <!-- 7. 后台管理 (dashed border to distinguish) -->
+  <rect x="810" y="148" width="120" height="36" rx="4" fill="#ffffff" stroke="#000000" stroke-width="2" stroke-dasharray="5,3"/>
+  <text x="870" y="171" text-anchor="middle" font-size="12" font-weight="bold" fill="#000000">后台管理模块</text>
+
+  <!-- ═══ SUB-ITEMS: vertical trunk + horizontal branches ═══
+       Sub-box width=80, height=26, font=11
+       Sub-box x = module_center + 2 (right of trunk line)
+       Trunk x = module_center
+  -->
+
+  <!-- ── 1. 用户认证 (4 items) trunk x=70 ── -->
+  <line x1="70" y1="184" x2="70" y2="348" stroke="#000" stroke-width="1.2"/>
+  <line x1="70" y1="210" x2="84" y2="210" stroke="#000" stroke-width="1.2"/>
+  <line x1="70" y1="246" x2="84" y2="246" stroke="#000" stroke-width="1.2"/>
+  <line x1="70" y1="282" x2="84" y2="282" stroke="#000" stroke-width="1.2"/>
+  <line x1="70" y1="318" x2="84" y2="318" stroke="#000" stroke-width="1.2"/>
+  <!-- last tick stops trunk -->
+  <rect x="84"  y="197" width="80" height="26" rx="3" fill="#ffffff" stroke="#000" stroke-width="1"/>
+  <text x="124" y="214" text-anchor="middle" font-size="11" fill="#000">用户注册</text>
+  <rect x="84"  y="233" width="80" height="26" rx="3" fill="#ffffff" stroke="#000" stroke-width="1"/>
+  <text x="124" y="250" text-anchor="middle" font-size="11" fill="#000">用户登录</text>
+  <rect x="84"  y="269" width="80" height="26" rx="3" fill="#ffffff" stroke="#000" stroke-width="1"/>
+  <text x="124" y="286" text-anchor="middle" font-size="11" fill="#000">密码找回</text>
+  <rect x="84"  y="305" width="80" height="26" rx="3" fill="#ffffff" stroke="#000" stroke-width="1"/>
+  <text x="124" y="322" text-anchor="middle" font-size="11" fill="#000">信息管理</text>
+
+  <!-- ── 2. 商品管理 (6 items) trunk x=210 ── -->
+  <line x1="210" y1="184" x2="210" y2="458" stroke="#000" stroke-width="1.2"/>
+  <line x1="210" y1="210" x2="224" y2="210" stroke="#000" stroke-width="1.2"/>
+  <line x1="210" y1="246" x2="224" y2="246" stroke="#000" stroke-width="1.2"/>
+  <line x1="210" y1="282" x2="224" y2="282" stroke="#000" stroke-width="1.2"/>
+  <line x1="210" y1="318" x2="224" y2="318" stroke="#000" stroke-width="1.2"/>
+  <line x1="210" y1="354" x2="224" y2="354" stroke="#000" stroke-width="1.2"/>
+  <line x1="210" y1="390" x2="224" y2="390" stroke="#000" stroke-width="1.2"/>
+  <line x1="210" y1="420" x2="224" y2="420" stroke="#000" stroke-width="1.2"/>
+  <line x1="210" y1="450" x2="224" y2="450" stroke="#000" stroke-width="1.2"/>
+  <rect x="224" y="197" width="80" height="26" rx="3" fill="#ffffff" stroke="#000" stroke-width="1"/>
+  <text x="264" y="214" text-anchor="middle" font-size="11" fill="#000">商品发布</text>
+  <rect x="224" y="233" width="80" height="26" rx="3" fill="#ffffff" stroke="#000" stroke-width="1"/>
+  <text x="264" y="250" text-anchor="middle" font-size="11" fill="#000">商品编辑</text>
+  <rect x="224" y="269" width="80" height="26" rx="3" fill="#ffffff" stroke="#000" stroke-width="1"/>
+  <text x="264" y="286" text-anchor="middle" font-size="11" fill="#000">上下架管理</text>
+  <rect x="224" y="305" width="80" height="26" rx="3" fill="#ffffff" stroke="#000" stroke-width="1"/>
+  <text x="264" y="322" text-anchor="middle" font-size="11" fill="#000">商品删除</text>
+  <rect x="224" y="341" width="80" height="26" rx="3" fill="#ffffff" stroke="#000" stroke-width="1"/>
+  <text x="264" y="358" text-anchor="middle" font-size="11" fill="#000">列表展示</text>
+  <rect x="224" y="377" width="80" height="26" rx="3" fill="#ffffff" stroke="#000" stroke-width="1"/>
+  <text x="264" y="394" text-anchor="middle" font-size="11" fill="#000">详情查看</text>
+  <rect x="224" y="377" width="80" height="26" rx="3" fill="#ffffff" stroke="#000" stroke-width="1"/>
+  <text x="264" y="390" text-anchor="middle" font-size="11" fill="#000">商品收藏</text>
+  <rect x="224" y="410" width="80" height="26" rx="3" fill="#ffffff" stroke="#000" stroke-width="1"/>
+  <text x="264" y="425" text-anchor="middle" font-size="11" fill="#000">浏览历史</text>
+  <rect x="224" y="440" width="80" height="26" rx="3" fill="#ffffff" stroke="#000" stroke-width="1"/>
+  <text x="264" y="455" text-anchor="middle" font-size="11" fill="#000">商品举报</text>
+
+  <!-- ── 3. 搜索分类 (4 items) trunk x=340 ── -->
+  <line x1="340" y1="184" x2="340" y2="348" stroke="#000" stroke-width="1.2"/>
+  <line x1="340" y1="210" x2="354" y2="210" stroke="#000" stroke-width="1.2"/>
+  <line x1="340" y1="246" x2="354" y2="246" stroke="#000" stroke-width="1.2"/>
+  <line x1="340" y1="282" x2="354" y2="282" stroke="#000" stroke-width="1.2"/>
+  <line x1="340" y1="318" x2="354" y2="318" stroke="#000" stroke-width="1.2"/>
+  <rect x="354" y="197" width="80" height="26" rx="3" fill="#ffffff" stroke="#000" stroke-width="1"/>
+  <text x="394" y="214" text-anchor="middle" font-size="11" fill="#000">关键词搜索</text>
+  <rect x="354" y="233" width="80" height="26" rx="3" fill="#ffffff" stroke="#000" stroke-width="1"/>
+  <text x="394" y="250" text-anchor="middle" font-size="11" fill="#000">分类筛选</text>
+  <rect x="354" y="269" width="80" height="26" rx="3" fill="#ffffff" stroke="#000" stroke-width="1"/>
+  <text x="394" y="286" text-anchor="middle" font-size="11" fill="#000">价格区间筛选</text>
+  <rect x="354" y="305" width="80" height="26" rx="3" fill="#ffffff" stroke="#000" stroke-width="1"/>
+  <text x="394" y="322" text-anchor="middle" font-size="11" fill="#000">排序功能</text>
+
+  <!-- ── 4. 订单管理 (5 items) trunk x=470 ── -->
+  <line x1="470" y1="184" x2="470" y2="420" stroke="#000" stroke-width="1.2"/>
+  <line x1="470" y1="210" x2="484" y2="210" stroke="#000" stroke-width="1.2"/>
+  <line x1="470" y1="246" x2="484" y2="246" stroke="#000" stroke-width="1.2"/>
+  <line x1="470" y1="282" x2="484" y2="282" stroke="#000" stroke-width="1.2"/>
+  <line x1="470" y1="318" x2="484" y2="318" stroke="#000" stroke-width="1.2"/>
+  <line x1="470" y1="354" x2="484" y2="354" stroke="#000" stroke-width="1.2"/>
+  <rect x="484" y="197" width="80" height="26" rx="3" fill="#ffffff" stroke="#000" stroke-width="1"/>
+  <text x="524" y="214" text-anchor="middle" font-size="11" fill="#000">创建订单</text>
+  <rect x="484" y="233" width="80" height="26" rx="3" fill="#ffffff" stroke="#000" stroke-width="1"/>
+  <text x="524" y="250" text-anchor="middle" font-size="11" fill="#000">确认订单</text>
+  <rect x="484" y="269" width="80" height="26" rx="3" fill="#ffffff" stroke="#000" stroke-width="1"/>
+  <text x="524" y="286" text-anchor="middle" font-size="11" fill="#000">完成订单</text>
+  <rect x="484" y="305" width="80" height="26" rx="3" fill="#ffffff" stroke="#000" stroke-width="1"/>
+  <text x="524" y="322" text-anchor="middle" font-size="11" fill="#000">取消订单</text>
+  <rect x="484" y="341" width="80" height="26" rx="3" fill="#ffffff" stroke="#000" stroke-width="1"/>
+  <text x="524" y="358" text-anchor="middle" font-size="11" fill="#000">订单查看</text>
+
+  <!-- ── 5. 评价 (2 items) trunk x=600 ── -->
+  <line x1="600" y1="184" x2="600" y2="276" stroke="#000" stroke-width="1.2"/>
+  <line x1="600" y1="210" x2="614" y2="210" stroke="#000" stroke-width="1.2"/>
+  <line x1="600" y1="246" x2="614" y2="246" stroke="#000" stroke-width="1.2"/>
+  <rect x="614" y="197" width="80" height="26" rx="3" fill="#ffffff" stroke="#000" stroke-width="1"/>
+  <text x="654" y="214" text-anchor="middle" font-size="11" fill="#000">发布评价</text>
+  <rect x="614" y="233" width="80" height="26" rx="3" fill="#ffffff" stroke="#000" stroke-width="1"/>
+  <text x="654" y="250" text-anchor="middle" font-size="11" fill="#000">查看评价</text>
+
+  <!-- ── 6. 即时通信 (3 items) trunk x=730 ── -->
+  <line x1="730" y1="184" x2="730" y2="312" stroke="#000" stroke-width="1.2"/>
+  <line x1="730" y1="210" x2="744" y2="210" stroke="#000" stroke-width="1.2"/>
+  <line x1="730" y1="246" x2="744" y2="246" stroke="#000" stroke-width="1.2"/>
+  <line x1="730" y1="282" x2="744" y2="282" stroke="#000" stroke-width="1.2"/>
+  <rect x="744" y="197" width="80" height="26" rx="3" fill="#ffffff" stroke="#000" stroke-width="1"/>
+  <text x="784" y="214" text-anchor="middle" font-size="11" fill="#000">在线聊天</text>
+  <rect x="744" y="233" width="80" height="26" rx="3" fill="#ffffff" stroke="#000" stroke-width="1"/>
+  <text x="784" y="250" text-anchor="middle" font-size="11" fill="#000">消息推送</text>
+  <rect x="744" y="269" width="80" height="26" rx="3" fill="#ffffff" stroke="#000" stroke-width="1"/>
+  <text x="784" y="286" text-anchor="middle" font-size="11" fill="#000">聊天记录</text>
+
+  <!-- ── 7. 后台管理 (5 items) trunk x=870, sub-boxes to the LEFT x=810-890 ── -->
+  <!-- Trunk goes DOWN from module bottom -->
+  <line x1="870" y1="184" x2="870" y2="420" stroke="#000" stroke-width="2" stroke-dasharray="4,2"/>
+  <!-- Branches go LEFT from trunk -->
+  <line x1="900" y1="210" x2="870" y2="210" stroke="#000" stroke-width="1.5"/>
+  <line x1="900" y1="246" x2="870" y2="246" stroke="#000" stroke-width="1.5"/>
+  <line x1="900" y1="282" x2="870" y2="282" stroke="#000" stroke-width="1.5"/>
+  <line x1="900" y1="318" x2="870" y2="318" stroke="#000" stroke-width="1.5"/>
+  <line x1="900" y1="354" x2="870" y2="354" stroke="#000" stroke-width="1.5"/>
+  <line x1="900" y1="392" x2="870" y2="392" stroke="#000" stroke-width="1.5"/>
+  <!-- Sub-boxes to the left of trunk: x=750 to 830 -->
+  <rect x="900" y="197" width="80" height="26" rx="3" fill="#f0f0f0" stroke="#000" stroke-width="1.5"/>
+  <text x="945" y="214" text-anchor="middle" font-size="11" font-weight="bold" fill="#000">用户管理</text>
+  <rect x="900" y="233" width="80" height="26" rx="3" fill="#f0f0f0" stroke="#000" stroke-width="1.5"/>
+  <text x="945" y="250" text-anchor="middle" font-size="11" font-weight="bold" fill="#000">商品管理</text>
+  <rect x="900" y="269" width="80" height="26" rx="3" fill="#f0f0f0" stroke="#000" stroke-width="1.5"/>
+  <text x="945" y="286" text-anchor="middle" font-size="11" font-weight="bold" fill="#000">订单管理</text>
+  <rect x="900" y="305" width="80" height="26" rx="3" fill="#f0f0f0" stroke="#000" stroke-width="1.5"/>
+  <text x="945" y="322" text-anchor="middle" font-size="11" font-weight="bold" fill="#000">分类管理</text>
+  <rect x="900" y="341" width="80" height="26" rx="3" fill="#f0f0f0" stroke="#000" stroke-width="1.5"/>
+  <text x="945" y="358" text-anchor="middle" font-size="11" font-weight="bold" fill="#000">数据统计</text>
+  <rect x="900" y="380" width="80" height="26" rx="3" fill="#f0f0f0" stroke="#000" stroke-width="1.5"/>
+  <text x="945" y="395" text-anchor="middle" font-size="11" font-weight="bold" fill="#000">举报管理</text>
+
+  <!-- ═══ LEGEND ═══ -->
+  <line x1="30" y1="510" x2="980" y2="510" stroke="#ccc" stroke-width="1"/>
+  <!-- front-end module sample -->
+  <rect x="30" y="522" width="16" height="16" rx="2" fill="#fff" stroke="#000" stroke-width="1.5"/>
+  <text x="52" y="534" font-size="11" fill="#333">前台功能模块</text>
+  <!-- back-end module sample -->
+  <rect x="180" y="522" width="16" height="16" rx="2" fill="#fff" stroke="#000" stroke-width="2" stroke-dasharray="4,2"/>
+  <text x="202" y="534" font-size="11" fill="#333">后台管理模块</text>
+  <!-- sub-item front -->
+  <rect x="340" y="522" width="16" height="16" rx="2" fill="#fff" stroke="#000" stroke-width="1"/>
+  <text x="362" y="534" font-size="11" fill="#333">前台子功能</text>
+  <!-- sub-item back -->
+  <rect x="480" y="522" width="16" height="16" rx="2" fill="#f0f0f0" stroke="#000" stroke-width="1.5"/>
+  <text x="502" y="534" font-size="11" fill="#333">后台子功能（灰底加粗）</text>
+</svg>
