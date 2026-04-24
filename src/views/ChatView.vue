@@ -10,10 +10,10 @@
         </div>
         <div v-loading="sessionsLoading" class="session-list">
           <div
-            v-for="s in sessions"
-            :key="s.sessionId"
-            :class="['session-item', { active: currentSessionId === s.sessionId }]"
-            @click="selectSession(s)"
+              v-for="s in sessions"
+              :key="s.sessionId"
+              :class="['session-item', { active: currentSessionId === s.sessionId }]"
+              @click="selectSession(s)"
           >
             <div class="session-avatar-wrap">
               <el-avatar :src="s.otherUserAvatar" :size="44">{{ s.otherUserName?.[0] }}</el-avatar>
@@ -65,36 +65,36 @@
 
           <div class="msg-area" ref="msgAreaRef">
             <el-button
-              v-if="hasMore"
-              text
-              size="small"
-              class="load-more"
-              @click="loadMore"
-              :loading="historyLoading"
+                v-if="hasMore"
+                text
+                size="small"
+                class="load-more"
+                @click="loadMore"
+                :loading="historyLoading"
             >加载更多历史消息</el-button>
-            
+
             <div
-              v-for="msg in messages"
-              :key="msg.id"
-              :class="['msg-row', msg.senderId == userStore.userId ? 'self' : 'other', { 'is-editing': isEditMode }]"
-              @click="isEditMode && toggleSelect(msg.id)"
+                v-for="msg in messages"
+                :key="msg.id"
+                :class="['msg-row', msg.senderId == userStore.userId ? 'self' : 'other', { 'is-editing': isEditMode }]"
+                @click="isEditMode && toggleSelect(msg.id)"
             >
               <el-checkbox
-                v-if="isEditMode"
-                :model-value="selectedIds.includes(msg.id)"
-                class="msg-checkbox"
-                @click.stop
+                  v-if="isEditMode"
+                  :model-value="selectedIds.includes(msg.id)"
+                  class="msg-checkbox"
+                  @click.stop
               />
 
               <el-avatar
-                v-if="msg.senderId != userStore.userId"
-                :src="currentSession.otherUserAvatar"
-                :size="34"
-                class="msg-avatar"
+                  v-if="msg.senderId != userStore.userId"
+                  :src="currentSession.otherUserAvatar"
+                  :size="34"
+                  class="msg-avatar"
               >
                 {{ currentSession.otherUserName?.[0] }}
               </el-avatar>
-              
+
               <div class="bubble-wrap">
                 <div class="bubble" :class="msg.contentType === 'IMAGE' ? 'img-bubble' : ''">
                   <img v-if="msg.contentType === 'IMAGE'" :src="msg.content" class="msg-img" />
@@ -108,20 +108,20 @@
           <div class="input-area">
             <div class="input-inner">
               <el-upload
-                action="/api/files/image"
-                :headers="uploadHeaders"
-                :show-file-list="false"
-                accept="image/*"
-                :on-success="onImageSend"
+                  action="/api/files/image"
+                  :headers="uploadHeaders"
+                  :show-file-list="false"
+                  accept="image/*"
+                  :on-success="onImageSend"
               >
                 <el-button :icon="Picture" circle class="upload-btn" />
               </el-upload>
               <el-input
-                v-model="inputMsg"
-                placeholder="输入消息，回车发送..."
-                @keyup.enter.exact="sendMsg"
-                class="msg-input"
-                :maxlength="500"
+                  v-model="inputMsg"
+                  placeholder="输入消息，回车发送..."
+                  @keyup.enter.exact="sendMsg"
+                  class="msg-input"
+                  :maxlength="500"
               />
               <el-button class="send-btn" @click="sendMsg" :disabled="!inputMsg.trim()">发送</el-button>
             </div>
@@ -238,18 +238,18 @@ function cancelEdit() {
 
 async function handleBatchDelete() {
   if (!selectedIds.value.length) return
-  
+
   try {
     await ElMessageBox.confirm(
-      `确定要删除选中的 ${selectedIds.value.length} 条聊天记录吗？此操作不会影响对方的记录。`,
-      '提示',
-      { type: 'warning' }
+        `确定要删除选中的 ${selectedIds.value.length} 条聊天记录吗？此操作不会影响对方的记录。`,
+        '提示',
+        { type: 'warning' }
     )
-    
+
     await request.delete(`/chat/sessions/${currentSessionId.value}/messages`, {
-      data: selectedIds.value 
+      data: selectedIds.value
     })
-    
+
     messages.value = messages.value.filter(m => !selectedIds.value.includes(m.id))
     ElMessage.success('删除成功')
     cancelEdit()
@@ -262,12 +262,14 @@ async function handleBatchDelete() {
 
 async function selectSession(s) {
   cancelEdit()
-  
+
   if (currentSubscription) {
     currentSubscription.unsubscribe()
+    // 【修复】：必须调用 ws.unsubscribe 把本地 Map 里的旧回调删掉！
+    ws.unsubscribe(`/topic/chat/${currentSessionId.value}`)
     currentSubscription = null
   }
-  
+
   currentSession.value   = s
   currentSessionId.value = s.sessionId
   messages.value         = []
@@ -291,8 +293,8 @@ async function loadHistory() {
   historyLoading.value = true
   try {
     const res = await request.get(
-      `/chat/sessions/${currentSessionId.value}/messages`,
-      { params: { page: currentPage.value, size: 20 } }
+        `/chat/sessions/${currentSessionId.value}/messages`,
+        { params: { page: currentPage.value, size: 20 } }
     )
     const data = res.data.data
     const newMsgs = data.list || []
@@ -682,7 +684,7 @@ const formatTime = d => {
 }
 
 .msg-row.self.is-editing {
-  flex-direction: row; 
+  flex-direction: row;
 }
 
 .msg-avatar {

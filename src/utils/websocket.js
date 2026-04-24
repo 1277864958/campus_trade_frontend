@@ -3,14 +3,20 @@ import SockJS from 'sockjs-client'
 
 let stompClient = null
 const subscribers = new Map()
-
+let currentToken = null //记录当前的 token
 /**
  * 连接 WebSocket（STOMP over SockJS）
  * @param {string} token  JWT access token
  * @param {function} onConnect 连接成功回调
  */
 export function connect(token, onConnect) {
-  if (stompClient?.connected) return
+  if (stompClient?.connected) {
+    // 【修复】如果已经连接，但 token 变了（比如切换账号了），必须断开旧连接！
+    if (currentToken === token) return
+    disconnect()
+  }
+
+  currentToken = token // 更新 token
 
   stompClient = new Client({
     webSocketFactory: () => new SockJS('/ws'),
@@ -47,17 +53,11 @@ export function disconnect() {
  * @param {string}   destination  如 /topic/chat/1 或 /user/queue/notify
  * @param {function} callback     收到消息时的回调，参数为解析后的 JSON 对象
  */
-// frontend/src/utils/websocket.js
-
 export function subscribe(destination, callback) {
   subscribers.set(destination, callback)
   if (stompClient?.connected) {
-    // 返回 STOMP 原始的订阅对象，它有一个 unsubscribe 方法
-    return stompClient.subscribe(destination, frame => {
-      try { callback(JSON.parse(frame.body)) } catch (_) {}
-    })
+    stompClient.subscribe(destination, frame => callback(JSON.parse(frame.body)))
   }
-  return null
 }
 
 /**
